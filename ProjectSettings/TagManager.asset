@@ -1,0 +1,62 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - Ladder
+  - Enemy
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - Ground
+  - Water
+  - UI
+  - Player
+  - Goal
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Farground
+    uniqueID: 3844870765
+    locked: 0
+  - name: Background
+    uniqueID: 1402977447
+    locked: 0
+  - name: Level
+    uniqueID: 2352110581
+    locked: 0
+  - name: Midground
+    uniqueID: 3121413565
+    locked: 0
+  - name: Foreground
+    uniqueID: 2998074101
+    locked: 0
+  m_RenderingLayers:
+  - Default
